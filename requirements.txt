@@ -1,0 +1,7 @@
+langchain
+pypdf
+sentence-transformers==2.7.0
+faiss-cpu
+numpy
+torch==2.2.2
+transformers==4.41.2
